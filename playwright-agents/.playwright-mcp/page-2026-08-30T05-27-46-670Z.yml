@@ -1,0 +1,852 @@
+- generic [active] [ref=f5e1]:
+  - table [ref=f5e2]:
+    - rowgroup [ref=f5e3]:
+      - row [ref=f5e4]:
+        - cell [ref=f5e5]:
+          - img "vtiger-crm-logo.gif" [ref=f5e6]
+        - cell [ref=f5e7]:
+          - table [ref=f5e9]:
+            - rowgroup [ref=f5e10]:
+              - row [ref=f5e11]:
+                - cell [ref=f5e12]:
+                  - textbox [ref=f5e13]: Search...
+                - cell [ref=f5e14]:
+                  - link:
+                    - /url: javascript:void(0);
+                    - img [ref=f5e15] [cursor=pointer]
+                - cell [ref=f5e16]:
+                  - button "Find" [ref=f5e17] [cursor=pointer]
+        - cell [ref=f5e18]:
+          - table [ref=f5e19]:
+            - rowgroup [ref=f5e20]:
+              - row [ref=f5e21]:
+                - cell "Administrator" [ref=f5e22]
+                - cell [ref=f5e23]
+                - cell [ref=f5e25]
+                - cell [ref=f5e28]
+  - table [ref=f5e30]:
+    - rowgroup [ref=f5e31]:
+      - row [ref=f5e32]:
+        - cell [ref=f5e33]:
+          - link [ref=f5e34] [cursor=pointer]:
+            - /url: index.php?module=Home&action=index&parenttab=My Home Page
+        - cell [ref=f5e36]:
+          - table [ref=f5e37]:
+            - rowgroup [ref=f5e38]:
+              - row [ref=f5e39]:
+                - cell [ref=f5e40]
+                - cell [ref=f5e42]:
+                  - link "Calendar" [ref=f5e43] [cursor=pointer]:
+                    - /url: index.php?module=Calendar&action=index
+                - cell [ref=f5e44]
+                - cell [ref=f5e46]:
+                  - link "Leads" [ref=f5e47] [cursor=pointer]:
+                    - /url: index.php?module=Leads&action=index
+                - cell [ref=f5e48]
+                - cell [ref=f5e50]:
+                  - link "Organizations" [ref=f5e51] [cursor=pointer]:
+                    - /url: index.php?module=Accounts&action=index
+                - cell [ref=f5e52]
+                - cell [ref=f5e54]:
+                  - link "Contacts" [ref=f5e55] [cursor=pointer]:
+                    - /url: index.php?module=Contacts&action=index
+                - cell [ref=f5e56]
+                - cell [ref=f5e58]:
+                  - link "Opportunities" [ref=f5e59] [cursor=pointer]:
+                    - /url: index.php?module=Potentials&action=index
+                - cell [ref=f5e60]
+                - cell [ref=f5e62]:
+                  - link "Products" [ref=f5e63] [cursor=pointer]:
+                    - /url: index.php?module=Products&action=index
+                - cell [ref=f5e64]
+                - cell [ref=f5e66]:
+                  - link "Documents" [ref=f5e67] [cursor=pointer]:
+                    - /url: index.php?module=Documents&action=index
+                - cell [ref=f5e68]
+                - cell [ref=f5e70]:
+                  - link "Email" [ref=f5e71] [cursor=pointer]:
+                    - /url: index.php?module=Emails&action=index
+                - cell [ref=f5e72]
+                - cell [ref=f5e74]:
+                  - link "Trouble Tickets" [ref=f5e75] [cursor=pointer]:
+                    - /url: index.php?module=HelpDesk&action=index
+                - cell [ref=f5e76]
+                - cell [ref=f5e78]:
+                  - link "Dashboard" [ref=f5e79] [cursor=pointer]:
+                    - /url: index.php?module=Dashboard&action=index
+                - cell [ref=f5e80]
+                - cell [ref=f5e82]:
+                  - link "More" [ref=f5e83] [cursor=pointer]:
+                    - /url: javascript:;
+                - cell [ref=f5e85]
+                - cell "Quick Create..." [ref=f5e87]:
+                  - combobox [ref=f5e88]:
+                    - option "Quick Create..." [selected]
+                    - option "New Organization"
+                    - option "New Asset"
+                    - option "New To Do"
+                    - option "New Campaign"
+                    - option "New Comment"
+                    - option "New Contact"
+                    - option "New Document"
+                    - option "New Event"
+                    - option "New Ticket"
+                    - option "New Lead"
+                    - option "New Opportunity"
+                    - option "New PriceBook"
+                    - option "New Product"
+                    - option "New Project"
+                    - option "New Project Milestone"
+                    - option "New Project Task"
+                    - option "New Service Contract"
+                    - option "New Service"
+                    - option "New Vendor"
+        - cell [ref=f5e89]
+  - table [ref=f5e90]:
+    - rowgroup [ref=f5e91]:
+      - row [ref=f5e92]:
+        - cell [ref=f5e93]
+      - row [ref=f5e94]:
+        - cell [ref=f5e95]:
+          - link "Contacts" [ref=f5e96] [cursor=pointer]:
+            - /url: index.php?action=ListView&module=Contacts&parenttab=Marketing
+        - cell [ref=f5e97]:
+          - table [ref=f5e98]:
+            - rowgroup [ref=f5e99]:
+              - row [ref=f5e100]:
+                - cell [ref=f5e101]
+                - cell [ref=f5e102]:
+                  - table [ref=f5e103]:
+                    - rowgroup [ref=f5e104]:
+                      - row [ref=f5e105]:
+                        - cell [ref=f5e106]:
+                          - table [ref=f5e107]:
+                            - rowgroup [ref=f5e108]:
+                              - row [ref=f5e109]:
+                                - cell [ref=f5e110]:
+                                  - link [ref=f5e111] [cursor=pointer]:
+                                    - /url: index.php?module=Contacts&action=EditView&return_action=DetailView&parenttab=Marketing
+                                    - img "Create Contact..." [ref=f5e112]
+                                - cell [ref=f5e113]:
+                                  - link [ref=f5e114] [cursor=pointer]:
+                                    - /url: javascript:;
+                                    - img "Search in Contacts..." [ref=f5e115]
+                - cell [ref=f5e116]
+                - cell [ref=f5e117]:
+                  - table [ref=f5e118]:
+                    - rowgroup [ref=f5e119]:
+                      - row [ref=f5e120]:
+                        - cell [ref=f5e121]:
+                          - link [ref=f5e122] [cursor=pointer]:
+                            - /url: javascript:;
+                            - img "Open Calendar..." [ref=f5e123]
+                        - cell [ref=f5e124]:
+                          - link [ref=f5e125] [cursor=pointer]:
+                            - /url: javascript:;
+                            - img "Show World Clock..." [ref=f5e126]
+                        - cell [ref=f5e127]:
+                          - link [ref=f5e128] [cursor=pointer]:
+                            - /url: "#"
+                            - img "Open Calculator..." [ref=f5e129]
+                        - cell [ref=f5e130]:
+                          - link [ref=f5e131] [cursor=pointer]:
+                            - /url: javascript:;
+                            - img "Chat..." [ref=f5e132]
+                        - cell [ref=f5e133]:
+                          - img "Last Viewed" [ref=f5e134]
+                - cell [ref=f5e135]
+                - cell [ref=f5e136]:
+                  - table [ref=f5e137]:
+                    - rowgroup [ref=f5e138]:
+                      - row [ref=f5e139]:
+                        - cell [ref=f5e140]:
+                          - link [ref=f5e141] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&action=Import&step=1&return_module=Contacts&return_action=index&parenttab=Marketing
+                            - img "Import Contacts" [ref=f5e142]
+                        - cell [ref=f5e143]:
+                          - link [ref=f5e144] [cursor=pointer]:
+                            - /url: javascript:void(0)
+                            - img "Export Contacts" [ref=f5e145]
+                        - cell [ref=f5e146]:
+                          - link [ref=f5e147] [cursor=pointer]:
+                            - /url: javascript:;
+                            - img "Find Duplicates" [ref=f5e148]
+                - cell [ref=f5e149]
+                - cell [ref=f5e150]:
+                  - table [ref=f5e151]:
+                    - rowgroup [ref=f5e152]:
+                      - row [ref=f5e153]:
+                        - cell [ref=f5e154]:
+                          - link [ref=f5e155] [cursor=pointer]:
+                            - /url: index.php?module=Settings&action=ModuleManager&module_settings=true&formodule=Contacts&parenttab=Settings
+                            - img "Contacts Settings" [ref=f5e156]
+      - row [ref=f5e157]:
+        - cell [ref=f5e158]
+  - table [ref=f5e159]:
+    - rowgroup [ref=f5e160]:
+      - row [ref=f5e161]:
+        - cell [ref=f5e162]
+        - cell [ref=f5e164]:
+          - table [ref=f5e167]:
+            - rowgroup [ref=f5e168]:
+              - row [ref=f5e169]:
+                - cell [ref=f5e170]:
+                  - text: Search
+                  - link "Go to Advanced Search" [ref=f5e172] [cursor=pointer]:
+                    - /url: "#"
+                - cell "Search for" [ref=f5e173]
+                - cell [ref=f5e174]:
+                  - textbox [ref=f5e175]
+                - cell "In" [ref=f5e176]
+                - cell [ref=f5e177]:
+                  - combobox [ref=f5e179]:
+                    - option "Contact Id" [selected]
+                    - option "First Name"
+                    - option "Last Name"
+                    - option "Title"
+                    - option "Organization Name"
+                    - option "Email"
+                    - option "Office Phone"
+                    - option "Assigned To"
+                - cell [ref=f5e180]:
+                  - button "Search Now" [ref=f5e181]
+                - cell "[x]" [ref=f5e182]
+              - row [ref=f5e183]:
+                - cell [ref=f5e184]:
+                  - table [ref=f5e185]:
+                    - rowgroup [ref=f5e186]:
+                      - row [ref=f5e187]:
+                        - cell "A" [ref=f5e188] [cursor=pointer]
+                        - cell "B" [ref=f5e189] [cursor=pointer]
+                        - cell "C" [ref=f5e190] [cursor=pointer]
+                        - cell "D" [ref=f5e191] [cursor=pointer]
+                        - cell "E" [ref=f5e192] [cursor=pointer]
+                        - cell "F" [ref=f5e193] [cursor=pointer]
+                        - cell "G" [ref=f5e194] [cursor=pointer]
+                        - cell "H" [ref=f5e195] [cursor=pointer]
+                        - cell "I" [ref=f5e196] [cursor=pointer]
+                        - cell "J" [ref=f5e197] [cursor=pointer]
+                        - cell "K" [ref=f5e198] [cursor=pointer]
+                        - cell "L" [ref=f5e199] [cursor=pointer]
+                        - cell "M" [ref=f5e200] [cursor=pointer]
+                        - cell "N" [ref=f5e201] [cursor=pointer]
+                        - cell "O" [ref=f5e202] [cursor=pointer]
+                        - cell "P" [ref=f5e203] [cursor=pointer]
+                        - cell "Q" [ref=f5e204] [cursor=pointer]
+                        - cell "R" [ref=f5e205] [cursor=pointer]
+                        - cell "S" [ref=f5e206] [cursor=pointer]
+                        - cell "T" [ref=f5e207] [cursor=pointer]
+                        - cell "U" [ref=f5e208] [cursor=pointer]
+                        - cell "V" [ref=f5e209] [cursor=pointer]
+                        - cell "W" [ref=f5e210] [cursor=pointer]
+                        - cell "X" [ref=f5e211] [cursor=pointer]
+                        - cell "Y" [ref=f5e212] [cursor=pointer]
+                        - cell "Z" [ref=f5e213] [cursor=pointer]
+          - table [ref=f5e216]:
+            - rowgroup [ref=f5e217]:
+              - row [ref=f5e218]:
+                - cell [ref=f5e219]:
+                  - table [ref=f5e220]:
+                    - rowgroup [ref=f5e221]:
+                      - row [ref=f5e222]:
+                        - cell "Showing Records 1 - 20 of 76" [ref=f5e223]
+                        - cell [ref=f5e224]:
+                          - table [ref=f5e225]:
+                            - rowgroup [ref=f5e226]:
+                              - row [ref=f5e227]:
+                                - cell [ref=f5e228]:
+                                  - table [ref=f5e229]:
+                                    - rowgroup [ref=f5e230]:
+                                      - row [ref=f5e231]:
+                                        - 'cell "Filters : All" [ref=f5e232]':
+                                          - generic [ref=f5e233]: "Filters :"
+                                          - combobox [ref=f5e234]:
+                                            - option "All" [selected]
+                                            - option "Contacts Address"
+                                            - option "Todays Birthday"
+                                        - cell [ref=f5e235]:
+                                          - link "Create Filter" [ref=f5e236] [cursor=pointer]:
+                                            - /url: index.php?module=Contacts&action=CustomView&parenttab=Marketing
+                                          - text: "| Edit | Delete"
+                        - cell [ref=f5e237]:
+                          - table [ref=f5e238]:
+                            - rowgroup [ref=f5e239]:
+                              - row [ref=f5e240]:
+                                - cell [ref=f5e241]:
+                                  - textbox [ref=f5e244]: "1"
+                                  - text: of 4
+                                  - link "Next" [ref=f5e245] [cursor=pointer]:
+                                    - /url: javascript:;
+                                  - link "Last" [ref=f5e247] [cursor=pointer]:
+                                    - /url: javascript:;
+                  - table [ref=f5e249]:
+                    - rowgroup [ref=f5e250]:
+                      - row [ref=f5e251]:
+                        - cell [ref=f5e252]:
+                          - button "Delete" [ref=f5e253]
+                          - button "Mass Edit" [ref=f5e254]
+                          - button "Send Mail" [ref=f5e255]
+                          - button "Send SMS" [ref=f5e256]
+                  - table [ref=f5e258]:
+                    - rowgroup [ref=f5e259]:
+                      - row [ref=f5e260]:
+                        - cell [ref=f5e261]:
+                          - checkbox [ref=f5e262]
+                        - cell [ref=f5e263]:
+                          - link "Contact Id" [ref=f5e264] [cursor=pointer]:
+                            - /url: javascript:;
+                        - cell [ref=f5e265]:
+                          - link "First Name" [ref=f5e266] [cursor=pointer]:
+                            - /url: javascript:;
+                        - cell [ref=f5e267]:
+                          - link "Last Name" [ref=f5e268] [cursor=pointer]:
+                            - /url: javascript:;
+                        - cell [ref=f5e269]:
+                          - link "Title" [ref=f5e270] [cursor=pointer]:
+                            - /url: javascript:;
+                        - cell "Organization Name" [ref=f5e271]
+                        - cell [ref=f5e272]:
+                          - link "Email" [ref=f5e273] [cursor=pointer]:
+                            - /url: javascript:;
+                        - cell [ref=f5e274]:
+                          - link "Office Phone" [ref=f5e275] [cursor=pointer]:
+                            - /url: javascript:;
+                        - cell [ref=f5e276]:
+                          - link "Assigned To" [ref=f5e277] [cursor=pointer]:
+                            - /url: javascript:;
+                        - cell "Action" [ref=f5e278]
+                      - row
+                      - row [ref=f5e279]:
+                        - cell [ref=f5e280]:
+                          - checkbox [ref=f5e281]
+                        - cell "CON48" [ref=f5e282]
+                        - cell [ref=f5e283]:
+                          - link "Sachin" [ref=f5e284] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=186
+                        - cell [ref=f5e285]:
+                          - link "Gupta" [ref=f5e286] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=186
+                        - cell [ref=f5e287]
+                        - cell "--" [ref=f5e288]
+                        - cell [ref=f5e289]:
+                          - link:
+                            - /url: javascript:InternalMailer(186,80,'email','Contacts','record_id');
+                        - cell [ref=f5e290]
+                        - cell "Administrator" [ref=f5e291]
+                        - cell [ref=f5e292]:
+                          - link "edit" [ref=f5e293] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&action=EditView&record=186&return_module=Contacts&return_action=index&parenttab=Marketing&return_viewname=7
+                          - text: "|"
+                          - link "del" [ref=f5e294] [cursor=pointer]:
+                            - /url: javascript:confirmdelete("index.php%3Fmodule%3DContacts%26action%3DDelete%26record%3D186%26return_module%3DContacts%26return_action%3Dindex%26parenttab%3DMarketing%26return_viewname%3D7")
+                      - row [ref=f5e295]:
+                        - cell [ref=f5e296]:
+                          - checkbox [ref=f5e297]
+                        - cell "CON51" [ref=f5e298]
+                        - cell [ref=f5e299]:
+                          - link "Sachin" [ref=f5e300] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=196
+                        - cell [ref=f5e301]:
+                          - link "Gupta" [ref=f5e302] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=196
+                        - cell [ref=f5e303]
+                        - cell "--" [ref=f5e304]
+                        - cell [ref=f5e305]:
+                          - link:
+                            - /url: javascript:InternalMailer(196,80,'email','Contacts','record_id');
+                        - cell [ref=f5e306]
+                        - cell "Administrator" [ref=f5e307]
+                        - cell [ref=f5e308]:
+                          - link "edit" [ref=f5e309] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&action=EditView&record=196&return_module=Contacts&return_action=index&parenttab=Marketing&return_viewname=7
+                          - text: "|"
+                          - link "del" [ref=f5e310] [cursor=pointer]:
+                            - /url: javascript:confirmdelete("index.php%3Fmodule%3DContacts%26action%3DDelete%26record%3D196%26return_module%3DContacts%26return_action%3Dindex%26parenttab%3DMarketing%26return_viewname%3D7")
+                      - row [ref=f5e311]:
+                        - cell [ref=f5e312]:
+                          - checkbox [ref=f5e313]
+                        - cell "CON52" [ref=f5e314]
+                        - cell [ref=f5e315]:
+                          - link "Piyush" [ref=f5e316] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=197
+                        - cell [ref=f5e317]:
+                          - link "Verma" [ref=f5e318] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=197
+                        - cell [ref=f5e319]
+                        - cell "--" [ref=f5e320]
+                        - cell [ref=f5e321]:
+                          - link:
+                            - /url: javascript:InternalMailer(197,80,'email','Contacts','record_id');
+                        - cell [ref=f5e322]
+                        - cell "Administrator" [ref=f5e323]
+                        - cell [ref=f5e324]:
+                          - link "edit" [ref=f5e325] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&action=EditView&record=197&return_module=Contacts&return_action=index&parenttab=Marketing&return_viewname=7
+                          - text: "|"
+                          - link "del" [ref=f5e326] [cursor=pointer]:
+                            - /url: javascript:confirmdelete("index.php%3Fmodule%3DContacts%26action%3DDelete%26record%3D197%26return_module%3DContacts%26return_action%3Dindex%26parenttab%3DMarketing%26return_viewname%3D7")
+                      - row [ref=f5e327]:
+                        - cell [ref=f5e328]:
+                          - checkbox [ref=f5e329]
+                        - cell "CON54" [ref=f5e330]
+                        - cell [ref=f5e331]:
+                          - link "Piyush" [ref=f5e332] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=199
+                        - cell [ref=f5e333]:
+                          - link "Verma" [ref=f5e334] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=199
+                        - cell [ref=f5e335]
+                        - cell "--" [ref=f5e336]
+                        - cell [ref=f5e337]:
+                          - link:
+                            - /url: javascript:InternalMailer(199,80,'email','Contacts','record_id');
+                        - cell [ref=f5e338]
+                        - cell "Administrator" [ref=f5e339]
+                        - cell [ref=f5e340]:
+                          - link "edit" [ref=f5e341] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&action=EditView&record=199&return_module=Contacts&return_action=index&parenttab=Marketing&return_viewname=7
+                          - text: "|"
+                          - link "del" [ref=f5e342] [cursor=pointer]:
+                            - /url: javascript:confirmdelete("index.php%3Fmodule%3DContacts%26action%3DDelete%26record%3D199%26return_module%3DContacts%26return_action%3Dindex%26parenttab%3DMarketing%26return_viewname%3D7")
+                      - row [ref=f5e343]:
+                        - cell [ref=f5e344]:
+                          - checkbox [ref=f5e345]
+                        - cell "CON55" [ref=f5e346]
+                        - cell "Contacts" [ref=f5e347]:
+                          - link "Contacts":
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=204
+                        - cell [ref=f5e348]:
+                          - link "Vishika" [ref=f5e349] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=204
+                        - cell [ref=f5e350]
+                        - cell [ref=f5e351]:
+                          - link "Tesla" [ref=f5e352] [cursor=pointer]:
+                            - /url: index.php?module=Accounts&action=DetailView&record=203
+                        - cell [ref=f5e353]:
+                          - link:
+                            - /url: javascript:InternalMailer(204,80,'email','Contacts','record_id');
+                        - cell [ref=f5e354]
+                        - cell "Administrator" [ref=f5e355]
+                        - cell [ref=f5e356]:
+                          - link "edit" [ref=f5e357] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&action=EditView&record=204&return_module=Contacts&return_action=index&parenttab=Marketing&return_viewname=7
+                          - text: "|"
+                          - link "del" [ref=f5e358] [cursor=pointer]:
+                            - /url: javascript:confirmdelete("index.php%3Fmodule%3DContacts%26action%3DDelete%26record%3D204%26return_module%3DContacts%26return_action%3Dindex%26parenttab%3DMarketing%26return_viewname%3D7")
+                      - row [ref=f5e359]:
+                        - cell [ref=f5e360]:
+                          - checkbox [ref=f5e361]
+                        - cell "CON56" [ref=f5e362]
+                        - cell "Contacts" [ref=f5e363]:
+                          - link "Contacts":
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=206
+                        - cell [ref=f5e364]:
+                          - link "Vishika" [ref=f5e365] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=206
+                        - cell [ref=f5e366]
+                        - cell [ref=f5e367]:
+                          - link "Tesla" [ref=f5e368] [cursor=pointer]:
+                            - /url: index.php?module=Accounts&action=DetailView&record=203
+                        - cell [ref=f5e369]:
+                          - link:
+                            - /url: javascript:InternalMailer(206,80,'email','Contacts','record_id');
+                        - cell [ref=f5e370]
+                        - cell "Administrator" [ref=f5e371]
+                        - cell [ref=f5e372]:
+                          - link "edit" [ref=f5e373] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&action=EditView&record=206&return_module=Contacts&return_action=index&parenttab=Marketing&return_viewname=7
+                          - text: "|"
+                          - link "del" [ref=f5e374] [cursor=pointer]:
+                            - /url: javascript:confirmdelete("index.php%3Fmodule%3DContacts%26action%3DDelete%26record%3D206%26return_module%3DContacts%26return_action%3Dindex%26parenttab%3DMarketing%26return_viewname%3D7")
+                      - row [ref=f5e375]:
+                        - cell [ref=f5e376]:
+                          - checkbox [ref=f5e377]
+                        - cell "CON57" [ref=f5e378]
+                        - cell [ref=f5e379]:
+                          - link "Jay" [ref=f5e380] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=208
+                        - cell [ref=f5e381]:
+                          - link "Gupta" [ref=f5e382] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=208
+                        - cell "Automation Testing" [ref=f5e383]
+                        - cell [ref=f5e384]:
+                          - link "Wipro" [ref=f5e385] [cursor=pointer]:
+                            - /url: index.php?module=Accounts&action=DetailView&record=161
+                        - cell [ref=f5e386]:
+                          - link "userEmail7789@gmail.com" [ref=f5e387] [cursor=pointer]:
+                            - /url: javascript:InternalMailer(208,80,'email','Contacts','record_id');
+                        - cell "9559624063" [ref=f5e388]
+                        - cell "Administrator" [ref=f5e389]
+                        - cell [ref=f5e390]:
+                          - link "edit" [ref=f5e391] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&action=EditView&record=208&return_module=Contacts&return_action=index&parenttab=Marketing&return_viewname=7
+                          - text: "|"
+                          - link "del" [ref=f5e392] [cursor=pointer]:
+                            - /url: javascript:confirmdelete("index.php%3Fmodule%3DContacts%26action%3DDelete%26record%3D208%26return_module%3DContacts%26return_action%3Dindex%26parenttab%3DMarketing%26return_viewname%3D7")
+                      - row [ref=f5e393]:
+                        - cell [ref=f5e394]:
+                          - checkbox [ref=f5e395]
+                        - cell "CON58" [ref=f5e396]
+                        - cell "Contacts" [ref=f5e397]:
+                          - link "Contacts":
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=226
+                        - cell [ref=f5e398]:
+                          - link "Kashyap" [ref=f5e399] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=226
+                        - cell [ref=f5e400]
+                        - cell "--" [ref=f5e401]
+                        - cell [ref=f5e402]:
+                          - link:
+                            - /url: javascript:InternalMailer(226,80,'email','Contacts','record_id');
+                        - cell [ref=f5e403]
+                        - cell "Administrator" [ref=f5e404]
+                        - cell [ref=f5e405]:
+                          - link "edit" [ref=f5e406] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&action=EditView&record=226&return_module=Contacts&return_action=index&parenttab=Marketing&return_viewname=7
+                          - text: "|"
+                          - link "del" [ref=f5e407] [cursor=pointer]:
+                            - /url: javascript:confirmdelete("index.php%3Fmodule%3DContacts%26action%3DDelete%26record%3D226%26return_module%3DContacts%26return_action%3Dindex%26parenttab%3DMarketing%26return_viewname%3D7")
+                      - row [ref=f5e408]:
+                        - cell [ref=f5e409]:
+                          - checkbox [ref=f5e410]
+                        - cell "CON59" [ref=f5e411]
+                        - cell [ref=f5e412]:
+                          - link "Ritesh" [ref=f5e413] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=227
+                        - cell [ref=f5e414]:
+                          - link "Yadav" [ref=f5e415] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=227
+                        - cell [ref=f5e416]
+                        - cell [ref=f5e417]:
+                          - link "Garments" [ref=f5e418] [cursor=pointer]:
+                            - /url: index.php?module=Accounts&action=DetailView&record=143
+                        - cell [ref=f5e419]:
+                          - link:
+                            - /url: javascript:InternalMailer(227,80,'email','Contacts','record_id');
+                        - cell [ref=f5e420]
+                        - cell "Administrator" [ref=f5e421]
+                        - cell [ref=f5e422]:
+                          - link "edit" [ref=f5e423] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&action=EditView&record=227&return_module=Contacts&return_action=index&parenttab=Marketing&return_viewname=7
+                          - text: "|"
+                          - link "del" [ref=f5e424] [cursor=pointer]:
+                            - /url: javascript:confirmdelete("index.php%3Fmodule%3DContacts%26action%3DDelete%26record%3D227%26return_module%3DContacts%26return_action%3Dindex%26parenttab%3DMarketing%26return_viewname%3D7")
+                      - row [ref=f5e425]:
+                        - cell [ref=f5e426]:
+                          - checkbox [ref=f5e427]
+                        - cell "CON60" [ref=f5e428]
+                        - cell [ref=f5e429]:
+                          - link "Ritesh" [ref=f5e430] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=228
+                        - cell [ref=f5e431]:
+                          - link "Yadav" [ref=f5e432] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=228
+                        - cell [ref=f5e433]
+                        - cell [ref=f5e434]:
+                          - link "Garments" [ref=f5e435] [cursor=pointer]:
+                            - /url: index.php?module=Accounts&action=DetailView&record=143
+                        - cell [ref=f5e436]:
+                          - link:
+                            - /url: javascript:InternalMailer(228,80,'email','Contacts','record_id');
+                        - cell [ref=f5e437]
+                        - cell "Administrator" [ref=f5e438]
+                        - cell [ref=f5e439]:
+                          - link "edit" [ref=f5e440] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&action=EditView&record=228&return_module=Contacts&return_action=index&parenttab=Marketing&return_viewname=7
+                          - text: "|"
+                          - link "del" [ref=f5e441] [cursor=pointer]:
+                            - /url: javascript:confirmdelete("index.php%3Fmodule%3DContacts%26action%3DDelete%26record%3D228%26return_module%3DContacts%26return_action%3Dindex%26parenttab%3DMarketing%26return_viewname%3D7")
+                      - row [ref=f5e442]:
+                        - cell [ref=f5e443]:
+                          - checkbox [ref=f5e444]
+                        - cell "CON61" [ref=f5e445]
+                        - cell [ref=f5e446]:
+                          - link "Ritesh" [ref=f5e447] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=229
+                        - cell [ref=f5e448]:
+                          - link "Yadav" [ref=f5e449] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=229
+                        - cell [ref=f5e450]
+                        - cell [ref=f5e451]:
+                          - link "Garments" [ref=f5e452] [cursor=pointer]:
+                            - /url: index.php?module=Accounts&action=DetailView&record=143
+                        - cell [ref=f5e453]:
+                          - link:
+                            - /url: javascript:InternalMailer(229,80,'email','Contacts','record_id');
+                        - cell [ref=f5e454]
+                        - cell "Administrator" [ref=f5e455]
+                        - cell [ref=f5e456]:
+                          - link "edit" [ref=f5e457] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&action=EditView&record=229&return_module=Contacts&return_action=index&parenttab=Marketing&return_viewname=7
+                          - text: "|"
+                          - link "del" [ref=f5e458] [cursor=pointer]:
+                            - /url: javascript:confirmdelete("index.php%3Fmodule%3DContacts%26action%3DDelete%26record%3D229%26return_module%3DContacts%26return_action%3Dindex%26parenttab%3DMarketing%26return_viewname%3D7")
+                      - row [ref=f5e459]:
+                        - cell [ref=f5e460]:
+                          - checkbox [ref=f5e461]
+                        - cell "CON62" [ref=f5e462]
+                        - cell [ref=f5e463]:
+                          - link "Ritesh" [ref=f5e464] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=230
+                        - cell [ref=f5e465]:
+                          - link "Yadav" [ref=f5e466] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=230
+                        - cell [ref=f5e467]
+                        - cell [ref=f5e468]:
+                          - link "Garments" [ref=f5e469] [cursor=pointer]:
+                            - /url: index.php?module=Accounts&action=DetailView&record=143
+                        - cell [ref=f5e470]:
+                          - link:
+                            - /url: javascript:InternalMailer(230,80,'email','Contacts','record_id');
+                        - cell [ref=f5e471]
+                        - cell "Administrator" [ref=f5e472]
+                        - cell [ref=f5e473]:
+                          - link "edit" [ref=f5e474] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&action=EditView&record=230&return_module=Contacts&return_action=index&parenttab=Marketing&return_viewname=7
+                          - text: "|"
+                          - link "del" [ref=f5e475] [cursor=pointer]:
+                            - /url: javascript:confirmdelete("index.php%3Fmodule%3DContacts%26action%3DDelete%26record%3D230%26return_module%3DContacts%26return_action%3Dindex%26parenttab%3DMarketing%26return_viewname%3D7")
+                      - row [ref=f5e476]:
+                        - cell [ref=f5e477]:
+                          - checkbox [ref=f5e478]
+                        - cell "CON63" [ref=f5e479]
+                        - cell [ref=f5e480]:
+                          - link "Ritesh" [ref=f5e481] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=263
+                        - cell [ref=f5e482]:
+                          - link "Yadav" [ref=f5e483] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=263
+                        - cell [ref=f5e484]
+                        - cell [ref=f5e485]:
+                          - link "Garments" [ref=f5e486] [cursor=pointer]:
+                            - /url: index.php?module=Accounts&action=DetailView&record=143
+                        - cell [ref=f5e487]:
+                          - link:
+                            - /url: javascript:InternalMailer(263,80,'email','Contacts','record_id');
+                        - cell [ref=f5e488]
+                        - cell "Administrator" [ref=f5e489]
+                        - cell [ref=f5e490]:
+                          - link "edit" [ref=f5e491] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&action=EditView&record=263&return_module=Contacts&return_action=index&parenttab=Marketing&return_viewname=7
+                          - text: "|"
+                          - link "del" [ref=f5e492] [cursor=pointer]:
+                            - /url: javascript:confirmdelete("index.php%3Fmodule%3DContacts%26action%3DDelete%26record%3D263%26return_module%3DContacts%26return_action%3Dindex%26parenttab%3DMarketing%26return_viewname%3D7")
+                      - row [ref=f5e493]:
+                        - cell [ref=f5e494]:
+                          - checkbox [ref=f5e495]
+                        - cell "CON64" [ref=f5e496]
+                        - cell [ref=f5e497]:
+                          - link "Ritesh" [ref=f5e498] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=264
+                        - cell [ref=f5e499]:
+                          - link "Yadav" [ref=f5e500] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=264
+                        - cell [ref=f5e501]
+                        - cell [ref=f5e502]:
+                          - link "Garments" [ref=f5e503] [cursor=pointer]:
+                            - /url: index.php?module=Accounts&action=DetailView&record=143
+                        - cell [ref=f5e504]:
+                          - link:
+                            - /url: javascript:InternalMailer(264,80,'email','Contacts','record_id');
+                        - cell [ref=f5e505]
+                        - cell "Administrator" [ref=f5e506]
+                        - cell [ref=f5e507]:
+                          - link "edit" [ref=f5e508] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&action=EditView&record=264&return_module=Contacts&return_action=index&parenttab=Marketing&return_viewname=7
+                          - text: "|"
+                          - link "del" [ref=f5e509] [cursor=pointer]:
+                            - /url: javascript:confirmdelete("index.php%3Fmodule%3DContacts%26action%3DDelete%26record%3D264%26return_module%3DContacts%26return_action%3Dindex%26parenttab%3DMarketing%26return_viewname%3D7")
+                      - row [ref=f5e510]:
+                        - cell [ref=f5e511]:
+                          - checkbox [ref=f5e512]
+                        - cell "CON65" [ref=f5e513]
+                        - cell [ref=f5e514]:
+                          - link "Ritesh" [ref=f5e515] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=265
+                        - cell [ref=f5e516]:
+                          - link "Yadav" [ref=f5e517] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=265
+                        - cell [ref=f5e518]
+                        - cell [ref=f5e519]:
+                          - link "Garments" [ref=f5e520] [cursor=pointer]:
+                            - /url: index.php?module=Accounts&action=DetailView&record=143
+                        - cell [ref=f5e521]:
+                          - link:
+                            - /url: javascript:InternalMailer(265,80,'email','Contacts','record_id');
+                        - cell [ref=f5e522]
+                        - cell "Administrator" [ref=f5e523]
+                        - cell [ref=f5e524]:
+                          - link "edit" [ref=f5e525] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&action=EditView&record=265&return_module=Contacts&return_action=index&parenttab=Marketing&return_viewname=7
+                          - text: "|"
+                          - link "del" [ref=f5e526] [cursor=pointer]:
+                            - /url: javascript:confirmdelete("index.php%3Fmodule%3DContacts%26action%3DDelete%26record%3D265%26return_module%3DContacts%26return_action%3Dindex%26parenttab%3DMarketing%26return_viewname%3D7")
+                      - row [ref=f5e527]:
+                        - cell [ref=f5e528]:
+                          - checkbox [ref=f5e529]
+                        - cell "CON66" [ref=f5e530]
+                        - cell [ref=f5e531]:
+                          - link "Ritesh" [ref=f5e532] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=266
+                        - cell [ref=f5e533]:
+                          - link "Yadav" [ref=f5e534] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=266
+                        - cell [ref=f5e535]
+                        - cell [ref=f5e536]:
+                          - link "Garments" [ref=f5e537] [cursor=pointer]:
+                            - /url: index.php?module=Accounts&action=DetailView&record=143
+                        - cell [ref=f5e538]:
+                          - link:
+                            - /url: javascript:InternalMailer(266,80,'email','Contacts','record_id');
+                        - cell [ref=f5e539]
+                        - cell "Administrator" [ref=f5e540]
+                        - cell [ref=f5e541]:
+                          - link "edit" [ref=f5e542] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&action=EditView&record=266&return_module=Contacts&return_action=index&parenttab=Marketing&return_viewname=7
+                          - text: "|"
+                          - link "del" [ref=f5e543] [cursor=pointer]:
+                            - /url: javascript:confirmdelete("index.php%3Fmodule%3DContacts%26action%3DDelete%26record%3D266%26return_module%3DContacts%26return_action%3Dindex%26parenttab%3DMarketing%26return_viewname%3D7")
+                      - row [ref=f5e544]:
+                        - cell [ref=f5e545]:
+                          - checkbox [ref=f5e546]
+                        - cell "CON67" [ref=f5e547]
+                        - cell [ref=f5e548]:
+                          - link "Jay" [ref=f5e549] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=267
+                        - cell [ref=f5e550]:
+                          - link "Gupta" [ref=f5e551] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=267
+                        - cell [ref=f5e552]
+                        - cell [ref=f5e553]:
+                          - link "Garments" [ref=f5e554] [cursor=pointer]:
+                            - /url: index.php?module=Accounts&action=DetailView&record=143
+                        - cell [ref=f5e555]:
+                          - link:
+                            - /url: javascript:InternalMailer(267,80,'email','Contacts','record_id');
+                        - cell [ref=f5e556]
+                        - cell "Administrator" [ref=f5e557]
+                        - cell [ref=f5e558]:
+                          - link "edit" [ref=f5e559] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&action=EditView&record=267&return_module=Contacts&return_action=index&parenttab=Marketing&return_viewname=7
+                          - text: "|"
+                          - link "del" [ref=f5e560] [cursor=pointer]:
+                            - /url: javascript:confirmdelete("index.php%3Fmodule%3DContacts%26action%3DDelete%26record%3D267%26return_module%3DContacts%26return_action%3Dindex%26parenttab%3DMarketing%26return_viewname%3D7")
+                      - row [ref=f5e561]:
+                        - cell [ref=f5e562]:
+                          - checkbox [ref=f5e563]
+                        - cell "CON68" [ref=f5e564]
+                        - cell "Contacts" [ref=f5e565]:
+                          - link "Contacts":
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=313
+                        - cell [ref=f5e566]:
+                          - link "Gupta" [ref=f5e567] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=313
+                        - cell [ref=f5e568]
+                        - cell [ref=f5e569]:
+                          - link "Gravity Automation Pvt. Ltd" [ref=f5e570] [cursor=pointer]:
+                            - /url: index.php?module=Accounts&action=DetailView&record=312
+                        - cell [ref=f5e571]:
+                          - link:
+                            - /url: javascript:InternalMailer(313,80,'email','Contacts','record_id');
+                        - cell [ref=f5e572]
+                        - cell "Administrator" [ref=f5e573]
+                        - cell [ref=f5e574]:
+                          - link "edit" [ref=f5e575] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&action=EditView&record=313&return_module=Contacts&return_action=index&parenttab=Marketing&return_viewname=7
+                          - text: "|"
+                          - link "del" [ref=f5e576] [cursor=pointer]:
+                            - /url: javascript:confirmdelete("index.php%3Fmodule%3DContacts%26action%3DDelete%26record%3D313%26return_module%3DContacts%26return_action%3Dindex%26parenttab%3DMarketing%26return_viewname%3D7")
+                      - row [ref=f5e577]:
+                        - cell [ref=f5e578]:
+                          - checkbox [ref=f5e579]
+                        - cell "CON69" [ref=f5e580]
+                        - cell "Contacts" [ref=f5e581]:
+                          - link "Contacts":
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=363
+                        - cell [ref=f5e582]:
+                          - link "Yadav" [ref=f5e583] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=363
+                        - cell [ref=f5e584]
+                        - cell "--" [ref=f5e585]
+                        - cell [ref=f5e586]:
+                          - link:
+                            - /url: javascript:InternalMailer(363,80,'email','Contacts','record_id');
+                        - cell [ref=f5e587]
+                        - cell "Administrator" [ref=f5e588]
+                        - cell [ref=f5e589]:
+                          - link "edit" [ref=f5e590] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&action=EditView&record=363&return_module=Contacts&return_action=index&parenttab=Marketing&return_viewname=7
+                          - text: "|"
+                          - link "del" [ref=f5e591] [cursor=pointer]:
+                            - /url: javascript:confirmdelete("index.php%3Fmodule%3DContacts%26action%3DDelete%26record%3D363%26return_module%3DContacts%26return_action%3Dindex%26parenttab%3DMarketing%26return_viewname%3D7")
+                      - row [ref=f5e592]:
+                        - cell [ref=f5e593]:
+                          - checkbox [ref=f5e594]
+                        - cell "CON70" [ref=f5e595]
+                        - cell "Contacts" [ref=f5e596]:
+                          - link "Contacts":
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=364
+                        - cell [ref=f5e597]:
+                          - link "Yadav" [ref=f5e598] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&parenttab=Marketing&action=DetailView&record=364
+                        - cell [ref=f5e599]
+                        - cell "--" [ref=f5e600]
+                        - cell [ref=f5e601]:
+                          - link:
+                            - /url: javascript:InternalMailer(364,80,'email','Contacts','record_id');
+                        - cell [ref=f5e602]
+                        - cell "Administrator" [ref=f5e603]
+                        - cell [ref=f5e604]:
+                          - link "edit" [ref=f5e605] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&action=EditView&record=364&return_module=Contacts&return_action=index&parenttab=Marketing&return_viewname=7
+                          - text: "|"
+                          - link "del" [ref=f5e606] [cursor=pointer]:
+                            - /url: javascript:confirmdelete("index.php%3Fmodule%3DContacts%26action%3DDelete%26record%3D364%26return_module%3DContacts%26return_action%3Dindex%26parenttab%3DMarketing%26return_viewname%3D7")
+                  - table [ref=f5e607]:
+                    - rowgroup [ref=f5e608]:
+                      - row [ref=f5e609]:
+                        - cell [ref=f5e610]:
+                          - button "Delete" [ref=f5e611]
+                          - button "Mass Edit" [ref=f5e612]
+                          - button "Send Mail" [ref=f5e613]
+                          - button "Send SMS" [ref=f5e614]
+                        - cell [ref=f5e615]:
+                          - table [ref=f5e616]:
+                            - rowgroup [ref=f5e617]:
+                              - row [ref=f5e618]:
+                                - cell [ref=f5e619]:
+                                  - link "Create Mail Merge templates" [ref=f5e620] [cursor=pointer]:
+                                    - /url: index.php?module=Settings&action=upload&tempModule=Contacts&parenttab=Settings
+              - row [ref=f5e621]:
+                - cell [ref=f5e622]:
+                  - table [ref=f5e623]:
+                    - rowgroup [ref=f5e624]:
+                      - row [ref=f5e625]:
+                        - cell "Showing Records 1 - 20 of 76" [ref=f5e626]
+                        - cell [ref=f5e627]:
+                          - table [ref=f5e628]:
+                            - rowgroup [ref=f5e629]:
+                              - row [ref=f5e630]:
+                                - cell [ref=f5e631]:
+                                  - textbox [ref=f5e634]: "1"
+                                  - text: of 4
+                                  - link "Next" [ref=f5e635] [cursor=pointer]:
+                                    - /url: javascript:;
+                                  - link "Last" [ref=f5e637] [cursor=pointer]:
+                                    - /url: javascript:;
+        - cell [ref=f5e639]
+  - table [ref=f5e641]:
+    - rowgroup [ref=f5e642]:
+      - row [ref=f5e643]:
+        - cell "Powered by vtiger CRM 5.4.0" [ref=f5e644]
+        - cell [ref=f5e646]:
+          - generic [ref=f5e647]:
+            - text: © 2004-2026
+            - link "vtiger.com" [ref=f5e648] [cursor=pointer]:
+              - /url: http://www.vtiger.com
+            - text: "|"
+            - link "Read License" [ref=f5e649] [cursor=pointer]:
+              - /url: javascript:mypopup()
+            - text: "|"
+            - link "Privacy Policy" [ref=f5e650] [cursor=pointer]:
+              - /url: http://www.vtiger.com/products/crm/privacy_policy.html

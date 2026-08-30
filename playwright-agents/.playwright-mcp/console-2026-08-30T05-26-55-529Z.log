@@ -1,0 +1,4 @@
+[    2178ms] [ERROR] Refused to set unsafe header "Connection" @ http://localhost:8888/include/scriptaculous/prototype.js:720
+[    2191ms] [ERROR] Refused to set unsafe header "Connection" @ http://localhost:8888/include/scriptaculous/prototype.js:720
+[    2193ms] [ERROR] Refused to set unsafe header "Connection" @ http://localhost:8888/include/scriptaculous/prototype.js:720
+[   45032ms] [ERROR] Refused to set unsafe header "Connection" @ http://localhost:8888/include/scriptaculous/prototype.js:720

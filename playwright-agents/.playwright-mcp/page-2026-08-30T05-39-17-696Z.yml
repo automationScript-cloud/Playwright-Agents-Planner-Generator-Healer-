@@ -1,0 +1,74 @@
+- table [ref=f22e3]:
+  - rowgroup [ref=f22e4]:
+    - row [ref=f22e5]:
+      - cell [ref=f22e6]:
+        - img "logo" [ref=f22e7]
+        - link "vtiger" [ref=f22e8] [cursor=pointer]:
+          - /url: http://www.vtiger.com
+    - row [ref=f22e9]:
+      - cell [ref=f22e10]:
+        - table [ref=f22e12]:
+          - rowgroup [ref=f22e13]:
+            - row [ref=f22e14]:
+              - cell "Get more out of vtiger CRM" [ref=f22e15]
+            - row [ref=f22e16]:
+              - cell [ref=f22e17]:
+                - link [ref=f22e18] [cursor=pointer]:
+                  - /url: http://www.vtiger.com/crm/official-add-ons/#Outlook
+                  - img "Outlook Plugin" [ref=f22e19]
+              - cell [ref=f22e20]:
+                - link [ref=f22e21] [cursor=pointer]:
+                  - /url: http://www.vtiger.com/crm/official-add-ons/#Exchange
+                  - img "Exchange Connector" [ref=f22e22]
+            - row [ref=f22e23]:
+              - cell [ref=f22e24]:
+                - link [ref=f22e25] [cursor=pointer]:
+                  - /url: http://itunes.apple.com/us/app/vtiger-crm-mobile/id381259792?mt=8
+                  - img "vtiger iPhone Application" [ref=f22e26]
+                  - img "vtiger iPhone Application" [ref=f22e27]
+              - cell [ref=f22e28]:
+                - link [ref=f22e29] [cursor=pointer]:
+                  - /url: https://market.android.com/details?id=com.vtiger.apps.gvtigerpro&feature=search_result
+                  - img "vtiger Android Application" [ref=f22e30]
+                  - img "vtiger Android Application" [ref=f22e31]
+      - cell "Powered by vtiger CRM - 5.4.0 User Name Password You must specify a valid username and password. Login Read License | Privacy Policy | © 2004- 2026" [ref=f22e32]:
+        - generic [ref=f22e33]:
+          - generic [ref=f22e34]: Powered by vtiger CRM - 5.4.0
+          - generic [ref=f22e36]:
+            - generic [ref=f22e37]: User Name
+            - textbox [active] [ref=f22e39]
+            - generic [ref=f22e40]: Password
+            - textbox [ref=f22e42]
+            - generic [ref=f22e43]: You must specify a valid username and password.
+            - button "Login" [ref=f22e45] [cursor=pointer]
+        - generic [ref=f22e46]:
+          - link "Read License" [ref=f22e47] [cursor=pointer]:
+            - /url: javascript:mypopup()
+          - text: "|"
+          - link "Privacy Policy" [ref=f22e48] [cursor=pointer]:
+            - /url: http://www.vtiger.com/products/crm/privacy_policy.html
+          - text: "| © 2004- 2026"
+    - row [ref=f22e49]:
+      - cell [ref=f22e50]:
+        - text: Connect with us
+        - link [ref=f22e51] [cursor=pointer]:
+          - /url: http://www.facebook.com/pages/vtiger/226866697333578?sk=app_143539149057867
+          - img "Facebook" [ref=f22e52]
+        - link [ref=f22e53] [cursor=pointer]:
+          - /url: http://twitter.com/#!/vtigercrm
+          - img "Twitter" [ref=f22e54]
+        - link [ref=f22e55] [cursor=pointer]:
+          - /url: http://www.linkedin.com/company/1270573?trk=tyah
+          - img "Linkedin" [ref=f22e56]
+        - link [ref=f22e57] [cursor=pointer]:
+          - /url: http://www.youtube.com/user/vtigercrm
+          - img "Videos" [ref=f22e58]
+        - link [ref=f22e59] [cursor=pointer]:
+          - /url: http://wiki.vtiger.com/
+          - img "Manuals" [ref=f22e60]
+        - link [ref=f22e61] [cursor=pointer]:
+          - /url: http://forums.vtiger.com/
+          - img "Forums" [ref=f22e62]
+        - link [ref=f22e63] [cursor=pointer]:
+          - /url: http://blogs.vtiger.com/
+          - img "Blogs" [ref=f22e64]

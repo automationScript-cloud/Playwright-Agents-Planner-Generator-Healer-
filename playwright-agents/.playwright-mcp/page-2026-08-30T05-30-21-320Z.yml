@@ -1,0 +1,425 @@
+- generic [active] [ref=f10e1]:
+  - table [ref=f10e2]:
+    - rowgroup [ref=f10e3]:
+      - row [ref=f10e4]:
+        - cell [ref=f10e5]:
+          - img "vtiger-crm-logo.gif" [ref=f10e6]
+        - cell [ref=f10e7]:
+          - table [ref=f10e9]:
+            - rowgroup [ref=f10e10]:
+              - row [ref=f10e11]:
+                - cell [ref=f10e12]:
+                  - textbox [ref=f10e13]: Search...
+                - cell [ref=f10e14]:
+                  - link:
+                    - /url: javascript:void(0);
+                    - img [ref=f10e15] [cursor=pointer]
+                - cell [ref=f10e16]:
+                  - button "Find" [ref=f10e17] [cursor=pointer]
+        - cell [ref=f10e18]:
+          - table [ref=f10e19]:
+            - rowgroup [ref=f10e20]:
+              - row [ref=f10e21]:
+                - cell "Administrator" [ref=f10e22]
+                - cell [ref=f10e23]
+                - cell [ref=f10e25]
+                - cell [ref=f10e28]
+  - table [ref=f10e30]:
+    - rowgroup [ref=f10e31]:
+      - row [ref=f10e32]:
+        - cell [ref=f10e33]:
+          - link [ref=f10e34] [cursor=pointer]:
+            - /url: index.php?module=Home&action=index&parenttab=My Home Page
+        - cell [ref=f10e36]:
+          - table [ref=f10e37]:
+            - rowgroup [ref=f10e38]:
+              - row [ref=f10e39]:
+                - cell [ref=f10e40]
+                - cell [ref=f10e42]:
+                  - link "Calendar" [ref=f10e43] [cursor=pointer]:
+                    - /url: index.php?module=Calendar&action=index
+                - cell [ref=f10e44]
+                - cell [ref=f10e46]:
+                  - link "Leads" [ref=f10e47] [cursor=pointer]:
+                    - /url: index.php?module=Leads&action=index
+                - cell [ref=f10e48]
+                - cell [ref=f10e50]:
+                  - link "Organizations" [ref=f10e51] [cursor=pointer]:
+                    - /url: index.php?module=Accounts&action=index
+                - cell [ref=f10e52]
+                - cell [ref=f10e54]:
+                  - link "Contacts" [ref=f10e55] [cursor=pointer]:
+                    - /url: index.php?module=Contacts&action=index
+                - cell [ref=f10e56]
+                - cell [ref=f10e58]:
+                  - link "Opportunities" [ref=f10e59] [cursor=pointer]:
+                    - /url: index.php?module=Potentials&action=index
+                - cell [ref=f10e60]
+                - cell [ref=f10e62]:
+                  - link "Products" [ref=f10e63] [cursor=pointer]:
+                    - /url: index.php?module=Products&action=index
+                - cell [ref=f10e64]
+                - cell [ref=f10e66]:
+                  - link "Documents" [ref=f10e67] [cursor=pointer]:
+                    - /url: index.php?module=Documents&action=index
+                - cell [ref=f10e68]
+                - cell [ref=f10e70]:
+                  - link "Email" [ref=f10e71] [cursor=pointer]:
+                    - /url: index.php?module=Emails&action=index
+                - cell [ref=f10e72]
+                - cell [ref=f10e74]:
+                  - link "Trouble Tickets" [ref=f10e75] [cursor=pointer]:
+                    - /url: index.php?module=HelpDesk&action=index
+                - cell [ref=f10e76]
+                - cell [ref=f10e78]:
+                  - link "Dashboard" [ref=f10e79] [cursor=pointer]:
+                    - /url: index.php?module=Dashboard&action=index
+                - cell [ref=f10e80]
+                - cell [ref=f10e82]:
+                  - link "More" [ref=f10e83] [cursor=pointer]:
+                    - /url: javascript:;
+                - cell [ref=f10e85]
+                - cell "Quick Create..." [ref=f10e87]:
+                  - combobox [ref=f10e88]:
+                    - option "Quick Create..." [selected]
+                    - option "New Organization"
+                    - option "New Asset"
+                    - option "New To Do"
+                    - option "New Campaign"
+                    - option "New Comment"
+                    - option "New Contact"
+                    - option "New Document"
+                    - option "New Event"
+                    - option "New Ticket"
+                    - option "New Lead"
+                    - option "New Opportunity"
+                    - option "New PriceBook"
+                    - option "New Product"
+                    - option "New Project"
+                    - option "New Project Milestone"
+                    - option "New Project Task"
+                    - option "New Service Contract"
+                    - option "New Service"
+                    - option "New Vendor"
+        - cell [ref=f10e89]
+  - table [ref=f10e90]:
+    - rowgroup [ref=f10e91]:
+      - row [ref=f10e92]:
+        - cell [ref=f10e93]
+      - row [ref=f10e94]:
+        - cell [ref=f10e95]:
+          - link "Contacts" [ref=f10e96] [cursor=pointer]:
+            - /url: index.php?action=ListView&module=Contacts&parenttab=Marketing
+        - cell [ref=f10e97]:
+          - table [ref=f10e98]:
+            - rowgroup [ref=f10e99]:
+              - row [ref=f10e100]:
+                - cell [ref=f10e101]
+                - cell [ref=f10e102]:
+                  - table [ref=f10e103]:
+                    - rowgroup [ref=f10e104]:
+                      - row [ref=f10e105]:
+                        - cell [ref=f10e106]:
+                          - table [ref=f10e107]:
+                            - rowgroup [ref=f10e108]:
+                              - row [ref=f10e109]:
+                                - cell [ref=f10e110]:
+                                  - link [ref=f10e111] [cursor=pointer]:
+                                    - /url: index.php?module=Contacts&action=EditView&return_action=DetailView&parenttab=Marketing
+                                    - img "Create Contact..." [ref=f10e112]
+                                - cell [ref=f10e113]
+                - cell [ref=f10e115]
+                - cell [ref=f10e116]:
+                  - table [ref=f10e117]:
+                    - rowgroup [ref=f10e118]:
+                      - row [ref=f10e119]:
+                        - cell [ref=f10e120]:
+                          - link [ref=f10e121] [cursor=pointer]:
+                            - /url: javascript:;
+                            - img "Open Calendar..." [ref=f10e122]
+                        - cell [ref=f10e123]:
+                          - link [ref=f10e124] [cursor=pointer]:
+                            - /url: javascript:;
+                            - img "Show World Clock..." [ref=f10e125]
+                        - cell [ref=f10e126]:
+                          - link [ref=f10e127] [cursor=pointer]:
+                            - /url: "#"
+                            - img "Open Calculator..." [ref=f10e128]
+                        - cell [ref=f10e129]:
+                          - link [ref=f10e130] [cursor=pointer]:
+                            - /url: javascript:;
+                            - img "Chat..." [ref=f10e131]
+                        - cell [ref=f10e132]:
+                          - img "Last Viewed" [ref=f10e133]
+                - cell [ref=f10e134]
+                - cell [ref=f10e135]:
+                  - table [ref=f10e136]:
+                    - rowgroup [ref=f10e137]:
+                      - row [ref=f10e138]:
+                        - cell [ref=f10e139]:
+                          - link [ref=f10e140] [cursor=pointer]:
+                            - /url: index.php?module=Contacts&action=Import&step=1&return_module=Contacts&return_action=index&parenttab=Marketing
+                            - img "Import Contacts" [ref=f10e141]
+                        - cell [ref=f10e142]:
+                          - link [ref=f10e143] [cursor=pointer]:
+                            - /url: javascript:void(0)
+                            - img "Export Contacts" [ref=f10e144]
+                        - cell [ref=f10e145]
+                - cell [ref=f10e147]
+                - cell [ref=f10e148]:
+                  - table [ref=f10e149]:
+                    - rowgroup [ref=f10e150]:
+                      - row [ref=f10e151]:
+                        - cell [ref=f10e152]:
+                          - link [ref=f10e153] [cursor=pointer]:
+                            - /url: index.php?module=Settings&action=ModuleManager&module_settings=true&formodule=Contacts&parenttab=Settings
+                            - img "Contacts Settings" [ref=f10e154]
+  - table [ref=f10e155]:
+    - rowgroup [ref=f10e156]:
+      - row [ref=f10e157]:
+        - cell [ref=f10e158]
+        - cell [ref=f10e160]:
+          - generic [ref=f10e161]:
+            - text: Creating New Contact
+            - separator [ref=f10e162]
+            - table [ref=f10e164]:
+              - rowgroup [ref=f10e165]:
+                - row [ref=f10e166]:
+                  - cell [ref=f10e167]:
+                    - table [ref=f10e168]:
+                      - rowgroup [ref=f10e169]:
+                        - row [ref=f10e170]:
+                          - cell [ref=f10e171]
+                          - cell "Contact Information" [ref=f10e172]
+                          - cell [ref=f10e173]
+                          - cell [ref=f10e174]
+                - row [ref=f10e175]:
+                  - cell [ref=f10e176]:
+                    - table [ref=f10e177]:
+                      - rowgroup [ref=f10e178]:
+                        - row [ref=f10e179]:
+                          - cell [ref=f10e180]:
+                            - table [ref=f10e181]:
+                              - rowgroup [ref=f10e182]:
+                                - row:
+                                  - cell
+                                - row [ref=f10e183]:
+                                  - cell [ref=f10e184]:
+                                    - table [ref=f10e185]:
+                                      - rowgroup [ref=f10e186]:
+                                        - row [ref=f10e187]:
+                                          - cell [ref=f10e188]:
+                                            - generic [ref=f10e189]:
+                                              - button "Save" [ref=f10e190]
+                                              - button "Cancel" [ref=f10e191]
+                                        - row [ref=f10e192]:
+                                          - cell "Contact Information" [ref=f10e193]
+                                        - row [ref=f10e194]:
+                                          - cell "First Name" [ref=f10e195]
+                                          - cell "--None--" [ref=f10e196]:
+                                            - combobox [ref=f10e197]:
+                                              - option "--None--" [selected]
+                                              - option "Mr."
+                                              - option "Ms."
+                                              - option "Mrs."
+                                              - option "Dr."
+                                              - option "Prof."
+                                            - textbox [ref=f10e198]
+                                          - cell "Contact Id" [ref=f10e199]
+                                          - cell [ref=f10e200]:
+                                            - textbox [ref=f10e201]: AUTO GEN ON SAVE
+                                        - row [ref=f10e202]:
+                                          - cell "*Last Name" [ref=f10e203]
+                                          - cell [ref=f10e204]:
+                                            - textbox [ref=f10e205]
+                                          - cell "Office Phone" [ref=f10e206]
+                                          - cell [ref=f10e207]:
+                                            - textbox [ref=f10e208]
+                                        - row [ref=f10e209]:
+                                          - cell "Organization Name" [ref=f10e210]
+                                          - cell [ref=f10e211]:
+                                            - textbox [ref=f10e212]
+                                            - img "Select" [ref=f10e213] [cursor=pointer]
+                                            - button "Clear" [ref=f10e214] [cursor=pointer]
+                                          - cell "Mobile" [ref=f10e215]
+                                          - cell [ref=f10e216]:
+                                            - textbox [ref=f10e217]
+                                        - row [ref=f10e218]:
+                                          - cell "Lead Source" [ref=f10e219]
+                                          - cell "--None--" [ref=f10e220]:
+                                            - combobox [ref=f10e221]:
+                                              - option "--None--" [selected]
+                                              - option "Cold Call"
+                                              - option "Existing Customer"
+                                              - option "Self Generated"
+                                              - option "Employee"
+                                              - option "Partner"
+                                              - option "Public Relations"
+                                              - option "Direct Mail"
+                                              - option "Conference"
+                                              - option "Trade Show"
+                                              - option "Web Site"
+                                              - option "Word of mouth"
+                                              - option "Other"
+                                          - cell "Home Phone" [ref=f10e222]
+                                          - cell [ref=f10e223]:
+                                            - textbox [ref=f10e224]
+                                        - row [ref=f10e225]:
+                                          - cell "Title" [ref=f10e226]
+                                          - cell [ref=f10e227]:
+                                            - textbox [ref=f10e228]
+                                          - cell "Other Phone" [ref=f10e229]
+                                          - cell [ref=f10e230]:
+                                            - textbox [ref=f10e231]
+                                        - row [ref=f10e232]:
+                                          - cell "Department" [ref=f10e233]
+                                          - cell [ref=f10e234]:
+                                            - textbox [ref=f10e235]
+                                          - cell "Fax" [ref=f10e236]
+                                          - cell [ref=f10e237]:
+                                            - textbox [ref=f10e238]
+                                        - row [ref=f10e239]:
+                                          - cell "Email" [ref=f10e240]
+                                          - cell [ref=f10e241]:
+                                            - textbox [ref=f10e242]
+                                          - cell "Birthdate" [ref=f10e243]
+                                          - cell [ref=f10e244]:
+                                            - textbox [ref=f10e245]
+                                            - emphasis [ref=f10e248]: (yyyy-mm-dd)
+                                        - row [ref=f10e249]:
+                                          - cell "Assistant" [ref=f10e250]
+                                          - cell [ref=f10e251]:
+                                            - textbox [ref=f10e252]
+                                          - cell "Reports To" [ref=f10e253]
+                                          - cell [ref=f10e254]:
+                                            - textbox [ref=f10e255]
+                                            - img "Select" [ref=f10e256] [cursor=pointer]
+                                            - button "Clear" [ref=f10e257] [cursor=pointer]
+                                        - row [ref=f10e258]:
+                                          - cell "Assistant Phone" [ref=f10e259]
+                                          - cell [ref=f10e260]:
+                                            - textbox [ref=f10e261]
+                                          - cell "Secondary Email" [ref=f10e262]
+                                          - cell [ref=f10e263]:
+                                            - textbox [ref=f10e264]
+                                        - row [ref=f10e265]:
+                                          - cell "Email Opt Out" [ref=f10e266]
+                                          - cell [ref=f10e267]:
+                                            - checkbox [ref=f10e268]
+                                          - cell "Do Not Call" [ref=f10e269]
+                                          - cell [ref=f10e270]:
+                                            - checkbox [ref=f10e271]
+                                        - row [ref=f10e272]:
+                                          - cell "Reference" [ref=f10e273]
+                                          - cell [ref=f10e274]:
+                                            - checkbox [ref=f10e275]
+                                          - cell "*Assigned To" [ref=f10e276]
+                                          - cell [ref=f10e277]:
+                                            - radio [checked] [ref=f10e278]
+                                            - text: User
+                                            - radio [ref=f10e279]
+                                            - text: Group
+                                            - combobox [ref=f10e281]:
+                                              - option "Administrator" [selected]
+                                        - row [ref=f10e282]:
+                                          - cell "Notify Owner" [ref=f10e283]
+                                          - cell [ref=f10e284]:
+                                            - checkbox [ref=f10e285]
+                                        - row [ref=f10e286]:
+                                          - cell "Customer Portal Information" [ref=f10e287]
+                                        - row [ref=f10e288]:
+                                          - cell "Portal User" [ref=f10e289]
+                                          - cell [ref=f10e290]:
+                                            - checkbox [ref=f10e291]
+                                          - cell "Support Start Date" [ref=f10e292]
+                                          - cell [ref=f10e293]:
+                                            - textbox [ref=f10e294]: 2026-08-30
+                                            - emphasis [ref=f10e297]: (yyyy-mm-dd)
+                                        - row [ref=f10e298]:
+                                          - cell "Support End Date" [ref=f10e299]
+                                          - cell [ref=f10e300]:
+                                            - textbox [ref=f10e301]: 2027-08-30
+                                            - emphasis [ref=f10e304]: (yyyy-mm-dd)
+                                        - row [ref=f10e305]:
+                                          - cell "Address Information" [ref=f10e306]
+                                          - cell "Copy Other Address" [ref=f10e307]:
+                                            - radio [ref=f10e308]
+                                            - text: Copy Other Address
+                                          - cell "Copy Mailing Address" [ref=f10e309]:
+                                            - radio [ref=f10e310]
+                                            - text: Copy Mailing Address
+                                        - row [ref=f10e311]:
+                                          - cell "Mailing Street" [ref=f10e312]
+                                          - cell [ref=f10e313]:
+                                            - textbox [ref=f10e314]
+                                          - cell "Other Street" [ref=f10e315]
+                                          - cell [ref=f10e316]:
+                                            - textbox [ref=f10e317]
+                                        - row [ref=f10e318]:
+                                          - cell "Mailing PO Box" [ref=f10e319]
+                                          - cell [ref=f10e320]:
+                                            - textbox [ref=f10e321]
+                                          - cell "Other PO Box" [ref=f10e322]
+                                          - cell [ref=f10e323]:
+                                            - textbox [ref=f10e324]
+                                        - row [ref=f10e325]:
+                                          - cell "Mailing City" [ref=f10e326]
+                                          - cell [ref=f10e327]:
+                                            - textbox [ref=f10e328]
+                                          - cell "Other City" [ref=f10e329]
+                                          - cell [ref=f10e330]:
+                                            - textbox [ref=f10e331]
+                                        - row [ref=f10e332]:
+                                          - cell "Mailing State" [ref=f10e333]
+                                          - cell [ref=f10e334]:
+                                            - textbox [ref=f10e335]
+                                          - cell "Other State" [ref=f10e336]
+                                          - cell [ref=f10e337]:
+                                            - textbox [ref=f10e338]
+                                        - row [ref=f10e339]:
+                                          - cell "Mailing Postal Code" [ref=f10e340]
+                                          - cell [ref=f10e341]:
+                                            - textbox [ref=f10e342]
+                                          - cell "Other Postal Code" [ref=f10e343]
+                                          - cell [ref=f10e344]:
+                                            - textbox [ref=f10e345]
+                                        - row [ref=f10e346]:
+                                          - cell "Mailing Country" [ref=f10e347]
+                                          - cell [ref=f10e348]:
+                                            - textbox [ref=f10e349]
+                                          - cell "Other Country" [ref=f10e350]
+                                          - cell [ref=f10e351]:
+                                            - textbox [ref=f10e352]
+                                        - row [ref=f10e353]:
+                                          - cell "Description Information" [ref=f10e354]
+                                        - row [ref=f10e355]:
+                                          - cell "Description" [ref=f10e356]
+                                          - cell [ref=f10e357]:
+                                            - textbox [ref=f10e358]
+                                        - row [ref=f10e359]:
+                                          - cell "Contact Image Information:" [ref=f10e360]
+                                        - row [ref=f10e361]:
+                                          - cell "Contact Image" [ref=f10e362]
+                                          - cell [ref=f10e363]:
+                                            - button "Choose File" [ref=f10e364]
+                                        - row [ref=f10e365]:
+                                          - cell [ref=f10e366]:
+                                            - generic [ref=f10e367]:
+                                              - button "Save" [ref=f10e368]
+                                              - button "Cancel" [ref=f10e369]
+        - cell [ref=f10e370]
+  - table [ref=f10e372]:
+    - rowgroup [ref=f10e373]:
+      - row [ref=f10e374]:
+        - cell "Powered by vtiger CRM 5.4.0" [ref=f10e375]
+        - cell [ref=f10e377]:
+          - generic [ref=f10e378]:
+            - text: © 2004-2026
+            - link "vtiger.com" [ref=f10e379] [cursor=pointer]:
+              - /url: http://www.vtiger.com
+            - text: "|"
+            - link "Read License" [ref=f10e380] [cursor=pointer]:
+              - /url: javascript:mypopup()
+            - text: "|"
+            - link "Privacy Policy" [ref=f10e381] [cursor=pointer]:
+              - /url: http://www.vtiger.com/products/crm/privacy_policy.html

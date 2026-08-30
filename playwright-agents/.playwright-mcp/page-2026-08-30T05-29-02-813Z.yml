@@ -1,0 +1,472 @@
+- generic [active] [ref=f8e1]:
+  - table [ref=f8e2]:
+    - rowgroup [ref=f8e3]:
+      - row [ref=f8e4]:
+        - cell [ref=f8e5]:
+          - img "vtiger-crm-logo.gif" [ref=f8e6]
+        - cell [ref=f8e7]:
+          - table [ref=f8e9]:
+            - rowgroup [ref=f8e10]:
+              - row [ref=f8e11]:
+                - cell [ref=f8e12]:
+                  - textbox [ref=f8e13]: Search...
+                - cell [ref=f8e14]:
+                  - link:
+                    - /url: javascript:void(0);
+                    - img [ref=f8e15] [cursor=pointer]
+                - cell [ref=f8e16]:
+                  - button "Find" [ref=f8e17] [cursor=pointer]
+        - cell [ref=f8e18]:
+          - table [ref=f8e19]:
+            - rowgroup [ref=f8e20]:
+              - row [ref=f8e21]:
+                - cell "Administrator" [ref=f8e22]
+                - cell [ref=f8e23]
+                - cell [ref=f8e25]
+                - cell [ref=f8e28]
+  - table [ref=f8e30]:
+    - rowgroup [ref=f8e31]:
+      - row [ref=f8e32]:
+        - cell [ref=f8e33]:
+          - link [ref=f8e34] [cursor=pointer]:
+            - /url: index.php?module=Home&action=index
+        - cell [ref=f8e36]:
+          - table [ref=f8e37]:
+            - rowgroup [ref=f8e38]:
+              - row [ref=f8e39]:
+                - cell [ref=f8e40]
+                - cell [ref=f8e42]:
+                  - link "Calendar" [ref=f8e43] [cursor=pointer]:
+                    - /url: index.php?module=Calendar&action=index
+                - cell [ref=f8e44]
+                - cell [ref=f8e46]:
+                  - link "Leads" [ref=f8e47] [cursor=pointer]:
+                    - /url: index.php?module=Leads&action=index
+                - cell [ref=f8e48]
+                - cell [ref=f8e50]:
+                  - link "Organizations" [ref=f8e51] [cursor=pointer]:
+                    - /url: index.php?module=Accounts&action=index
+                - cell [ref=f8e52]
+                - cell [ref=f8e54]:
+                  - link "Contacts" [ref=f8e55] [cursor=pointer]:
+                    - /url: index.php?module=Contacts&action=index
+                - cell [ref=f8e56]
+                - cell [ref=f8e58]:
+                  - link "Opportunities" [ref=f8e59] [cursor=pointer]:
+                    - /url: index.php?module=Potentials&action=index
+                - cell [ref=f8e60]
+                - cell [ref=f8e62]:
+                  - link "Products" [ref=f8e63] [cursor=pointer]:
+                    - /url: index.php?module=Products&action=index
+                - cell [ref=f8e64]
+                - cell [ref=f8e66]:
+                  - link "Documents" [ref=f8e67] [cursor=pointer]:
+                    - /url: index.php?module=Documents&action=index
+                - cell [ref=f8e68]
+                - cell [ref=f8e70]:
+                  - link "Email" [ref=f8e71] [cursor=pointer]:
+                    - /url: index.php?module=Emails&action=index
+                - cell [ref=f8e72]
+                - cell [ref=f8e74]:
+                  - link "Trouble Tickets" [ref=f8e75] [cursor=pointer]:
+                    - /url: index.php?module=HelpDesk&action=index
+                - cell [ref=f8e76]
+                - cell [ref=f8e78]:
+                  - link "Dashboard" [ref=f8e79] [cursor=pointer]:
+                    - /url: index.php?module=Dashboard&action=index
+                - cell [ref=f8e80]
+                - cell [ref=f8e82]:
+                  - link "More" [ref=f8e83] [cursor=pointer]:
+                    - /url: javascript:;
+                - cell [ref=f8e85]
+                - cell "Quick Create..." [ref=f8e87]:
+                  - combobox [ref=f8e88]:
+                    - option "Quick Create..." [selected]
+                    - option "New Organization"
+                    - option "New Asset"
+                    - option "New To Do"
+                    - option "New Campaign"
+                    - option "New Comment"
+                    - option "New Contact"
+                    - option "New Document"
+                    - option "New Event"
+                    - option "New Ticket"
+                    - option "New Lead"
+                    - option "New Opportunity"
+                    - option "New PriceBook"
+                    - option "New Product"
+                    - option "New Project"
+                    - option "New Project Milestone"
+                    - option "New Project Task"
+                    - option "New Service Contract"
+                    - option "New Service"
+                    - option "New Vendor"
+        - cell [ref=f8e89]
+  - table [ref=f8e90]:
+    - rowgroup [ref=f8e91]:
+      - row [ref=f8e92] [cursor=pointer]:
+        - cell [ref=f8e93]:
+          - link "Home" [ref=f8e94]:
+            - /url: index.php?action=index&module=Home
+        - cell [ref=f8e95]
+        - cell [ref=f8e96]
+        - cell [ref=f8e98]:
+          - img "Open Calendar..." [ref=f8e99]
+        - cell [ref=f8e100]:
+          - img "Show World Clock..." [ref=f8e101]
+        - cell [ref=f8e102]:
+          - img "Open Calculator..." [ref=f8e103]
+        - cell [ref=f8e104]:
+          - img "Chat..." [ref=f8e105]
+        - cell [ref=f8e106]:
+          - img "Last Viewed" [ref=f8e107]
+        - cell [ref=f8e108]:
+          - img "Change layout" [ref=f8e109]
+        - cell [ref=f8e110]
+  - table [ref=f8e111]:
+    - rowgroup [ref=f8e112]:
+      - row [ref=f8e113]:
+        - cell [ref=f8e114]:
+          - generic [ref=f8e115]:
+            - generic [ref=f8e116]:
+              - table [ref=f8e117]:
+                - rowgroup [ref=f8e118]:
+                  - row [ref=f8e119]:
+                    - cell "Pending Activities" [ref=f8e120]
+                    - cell [ref=f8e121]
+                    - cell [ref=f8e124]:
+                      - img "Edit" [ref=f8e126] [cursor=pointer]
+                      - img "Refresh" [ref=f8e128] [cursor=pointer]
+                      - img "Hide" [ref=f8e130] [cursor=pointer]
+                      - img "Close" [ref=f8e131]
+              - table:
+                - rowgroup:
+                  - row:
+                    - cell
+              - table [ref=f8e132]:
+                - rowgroup [ref=f8e133]:
+                  - row [ref=f8e134]:
+                    - cell [ref=f8e135]:
+                      - link "Scroll" [ref=f8e136] [cursor=pointer]:
+                        - /url: javascript:;
+                    - cell [ref=f8e137]:
+                      - link "More" [ref=f8e138] [cursor=pointer]:
+                        - /url: "#"
+            - generic [ref=f8e139]:
+              - table [ref=f8e140]:
+                - rowgroup [ref=f8e141]:
+                  - row [ref=f8e142]:
+                    - cell "Top Purchase Orders" [ref=f8e143]
+                    - cell [ref=f8e144]
+                    - cell [ref=f8e147]:
+                      - img "Edit" [ref=f8e149] [cursor=pointer]
+                      - img "Refresh" [ref=f8e151] [cursor=pointer]
+                      - img "Hide" [ref=f8e153] [cursor=pointer]
+                      - img "Close" [ref=f8e154]
+              - table:
+                - rowgroup:
+                  - row:
+                    - cell
+              - table [ref=f8e155]:
+                - rowgroup [ref=f8e156]:
+                  - row [ref=f8e157]:
+                    - cell [ref=f8e158]:
+                      - link "Scroll" [ref=f8e159] [cursor=pointer]:
+                        - /url: javascript:;
+                    - cell [ref=f8e160]:
+                      - link "More" [ref=f8e161] [cursor=pointer]:
+                        - /url: "#"
+            - generic [ref=f8e162]:
+              - table [ref=f8e163]:
+                - rowgroup [ref=f8e164]:
+                  - row [ref=f8e165]:
+                    - cell "Top Invoices" [ref=f8e166]
+                    - cell [ref=f8e167]
+                    - cell [ref=f8e170]:
+                      - img "Edit" [ref=f8e172] [cursor=pointer]
+                      - img "Refresh" [ref=f8e174] [cursor=pointer]
+                      - img "Hide" [ref=f8e176] [cursor=pointer]
+                      - img "Close" [ref=f8e177]
+              - table:
+                - rowgroup:
+                  - row:
+                    - cell
+              - table [ref=f8e178]:
+                - rowgroup [ref=f8e179]:
+                  - row [ref=f8e180]:
+                    - cell [ref=f8e181]:
+                      - link "Scroll" [ref=f8e182] [cursor=pointer]:
+                        - /url: javascript:;
+                    - cell [ref=f8e183]:
+                      - link "More" [ref=f8e184] [cursor=pointer]:
+                        - /url: "#"
+            - generic [ref=f8e185]:
+              - table [ref=f8e186]:
+                - rowgroup [ref=f8e187]:
+                  - row [ref=f8e188]:
+                    - cell "Top Sales Orders" [ref=f8e189]
+                    - cell [ref=f8e190]
+                    - cell [ref=f8e193]:
+                      - img "Edit" [ref=f8e195] [cursor=pointer]
+                      - img "Refresh" [ref=f8e197] [cursor=pointer]
+                      - img "Hide" [ref=f8e199] [cursor=pointer]
+                      - img "Close" [ref=f8e200]
+              - table:
+                - rowgroup:
+                  - row:
+                    - cell
+              - table [ref=f8e201]:
+                - rowgroup [ref=f8e202]:
+                  - row [ref=f8e203]:
+                    - cell [ref=f8e204]:
+                      - link "Scroll" [ref=f8e205] [cursor=pointer]:
+                        - /url: javascript:;
+                    - cell [ref=f8e206]:
+                      - link "More" [ref=f8e207] [cursor=pointer]:
+                        - /url: "#"
+            - generic [ref=f8e208]:
+              - table [ref=f8e209]:
+                - rowgroup [ref=f8e210]:
+                  - row [ref=f8e211]:
+                    - cell "My Group Allocation" [ref=f8e212]
+                    - cell [ref=f8e213]
+                    - cell [ref=f8e216]:
+                      - img "Edit" [ref=f8e218] [cursor=pointer]
+                      - img "Refresh" [ref=f8e220] [cursor=pointer]
+                      - img "Hide" [ref=f8e222] [cursor=pointer]
+                      - img "Close" [ref=f8e223]
+              - table:
+                - rowgroup:
+                  - row:
+                    - cell
+              - table [ref=f8e224]:
+                - rowgroup [ref=f8e225]:
+                  - row [ref=f8e226]:
+                    - cell [ref=f8e227]:
+                      - link "Scroll" [ref=f8e228] [cursor=pointer]:
+                        - /url: javascript:;
+            - generic [ref=f8e229]:
+              - table [ref=f8e230]:
+                - rowgroup [ref=f8e231]:
+                  - row [ref=f8e232]:
+                    - cell "Upcoming Activities" [ref=f8e233]
+                    - cell [ref=f8e234]
+                    - cell [ref=f8e237]:
+                      - img "Edit" [ref=f8e239] [cursor=pointer]
+                      - img "Refresh" [ref=f8e241] [cursor=pointer]
+                      - img "Hide" [ref=f8e243] [cursor=pointer]
+                      - img "Close" [ref=f8e244]
+              - table:
+                - rowgroup:
+                  - row:
+                    - cell
+              - table [ref=f8e245]:
+                - rowgroup [ref=f8e246]:
+                  - row [ref=f8e247]:
+                    - cell [ref=f8e248]:
+                      - link "Scroll" [ref=f8e249] [cursor=pointer]:
+                        - /url: javascript:;
+                    - cell [ref=f8e250]:
+                      - link "More" [ref=f8e251] [cursor=pointer]:
+                        - /url: "#"
+            - generic [ref=f8e252]:
+              - table [ref=f8e253]:
+                - rowgroup [ref=f8e254]:
+                  - row [ref=f8e255]:
+                    - cell "Top Trouble Tickets" [ref=f8e256]
+                    - cell [ref=f8e257]
+                    - cell [ref=f8e260]:
+                      - img "Edit" [ref=f8e262] [cursor=pointer]
+                      - img "Refresh" [ref=f8e264] [cursor=pointer]
+                      - img "Hide" [ref=f8e266] [cursor=pointer]
+                      - img "Close" [ref=f8e267]
+              - table:
+                - rowgroup:
+                  - row:
+                    - cell
+              - table [ref=f8e268]:
+                - rowgroup [ref=f8e269]:
+                  - row [ref=f8e270]:
+                    - cell [ref=f8e271]:
+                      - link "Scroll" [ref=f8e272] [cursor=pointer]:
+                        - /url: javascript:;
+                    - cell [ref=f8e273]:
+                      - link "More" [ref=f8e274] [cursor=pointer]:
+                        - /url: "#"
+            - generic [ref=f8e275]:
+              - table [ref=f8e276]:
+                - rowgroup [ref=f8e277]:
+                  - row [ref=f8e278]:
+                    - cell "Key Metrics" [ref=f8e279]
+                    - cell [ref=f8e280]
+                    - cell [ref=f8e283]:
+                      - img "Edit" [ref=f8e284]
+                      - img "Refresh" [ref=f8e286] [cursor=pointer]
+                      - img "Hide" [ref=f8e288] [cursor=pointer]
+                      - img "Close" [ref=f8e289]
+              - table:
+                - rowgroup:
+                  - row:
+                    - cell
+              - table [ref=f8e290]:
+                - rowgroup [ref=f8e291]:
+                  - row [ref=f8e292]:
+                    - cell [ref=f8e293]:
+                      - link "Scroll" [ref=f8e294] [cursor=pointer]:
+                        - /url: javascript:;
+            - generic [ref=f8e295]:
+              - table [ref=f8e296]:
+                - rowgroup [ref=f8e297]:
+                  - row [ref=f8e298]:
+                    - cell "Top Quotes" [ref=f8e299]
+                    - cell [ref=f8e300]
+                    - cell [ref=f8e303]:
+                      - img "Edit" [ref=f8e305] [cursor=pointer]
+                      - img "Refresh" [ref=f8e307] [cursor=pointer]
+                      - img "Hide" [ref=f8e309] [cursor=pointer]
+                      - img "Close" [ref=f8e310]
+              - table:
+                - rowgroup:
+                  - row:
+                    - cell
+              - table [ref=f8e311]:
+                - rowgroup [ref=f8e312]:
+                  - row [ref=f8e313]:
+                    - cell [ref=f8e314]:
+                      - link "Scroll" [ref=f8e315] [cursor=pointer]:
+                        - /url: javascript:;
+                    - cell [ref=f8e316]:
+                      - link "More" [ref=f8e317] [cursor=pointer]:
+                        - /url: "#"
+            - generic [ref=f8e318]:
+              - table [ref=f8e319]:
+                - rowgroup [ref=f8e320]:
+                  - row [ref=f8e321]:
+                    - cell "Top Opportunities" [ref=f8e322]
+                    - cell [ref=f8e323]
+                    - cell [ref=f8e326]:
+                      - img "Edit" [ref=f8e328] [cursor=pointer]
+                      - img "Refresh" [ref=f8e330] [cursor=pointer]
+                      - img "Hide" [ref=f8e332] [cursor=pointer]
+                      - img "Close" [ref=f8e333]
+              - table:
+                - rowgroup:
+                  - row:
+                    - cell
+              - table [ref=f8e334]:
+                - rowgroup [ref=f8e335]:
+                  - row [ref=f8e336]:
+                    - cell [ref=f8e337]:
+                      - link "Scroll" [ref=f8e338] [cursor=pointer]:
+                        - /url: javascript:;
+                    - cell [ref=f8e339]:
+                      - link "More" [ref=f8e340] [cursor=pointer]:
+                        - /url: "#"
+            - generic [ref=f8e341]:
+              - table [ref=f8e342]:
+                - rowgroup [ref=f8e343]:
+                  - row [ref=f8e344]:
+                    - cell "Home Page Dashboard" [ref=f8e345]
+                    - cell [ref=f8e346]
+                    - cell [ref=f8e349]:
+                      - img "Edit" [ref=f8e350]
+                      - img "Refresh" [ref=f8e352] [cursor=pointer]
+                      - img "Hide" [ref=f8e354] [cursor=pointer]
+                      - img "Close" [ref=f8e355]
+              - table:
+                - rowgroup:
+                  - row:
+                    - cell
+              - table [ref=f8e356]:
+                - rowgroup [ref=f8e357]:
+                  - row [ref=f8e358]:
+                    - cell [ref=f8e359]:
+                      - link "Scroll" [ref=f8e360] [cursor=pointer]:
+                        - /url: javascript:;
+            - generic [ref=f8e361]:
+              - table [ref=f8e362]:
+                - rowgroup [ref=f8e363]:
+                  - row [ref=f8e364]:
+                    - cell "My Recent FAQs" [ref=f8e365]
+                    - cell [ref=f8e366]
+                    - cell [ref=f8e369]:
+                      - img "Edit" [ref=f8e371] [cursor=pointer]
+                      - img "Refresh" [ref=f8e373] [cursor=pointer]
+                      - img "Hide" [ref=f8e375] [cursor=pointer]
+                      - img "Close" [ref=f8e376]
+              - table:
+                - rowgroup:
+                  - row:
+                    - cell
+              - table [ref=f8e377]:
+                - rowgroup [ref=f8e378]:
+                  - row [ref=f8e379]:
+                    - cell [ref=f8e380]:
+                      - link "Scroll" [ref=f8e381] [cursor=pointer]:
+                        - /url: javascript:;
+                    - cell [ref=f8e382]:
+                      - link "More" [ref=f8e383] [cursor=pointer]:
+                        - /url: "#"
+            - generic [ref=f8e384]:
+              - table [ref=f8e385]:
+                - rowgroup [ref=f8e386]:
+                  - row [ref=f8e387]:
+                    - cell "My New Leads" [ref=f8e388]
+                    - cell [ref=f8e389]
+                    - cell [ref=f8e392]:
+                      - img "Edit" [ref=f8e394] [cursor=pointer]
+                      - img "Refresh" [ref=f8e396] [cursor=pointer]
+                      - img "Hide" [ref=f8e398] [cursor=pointer]
+                      - img "Close" [ref=f8e399]
+              - table:
+                - rowgroup:
+                  - row:
+                    - cell
+              - table [ref=f8e400]:
+                - rowgroup [ref=f8e401]:
+                  - row [ref=f8e402]:
+                    - cell [ref=f8e403]:
+                      - link "Scroll" [ref=f8e404] [cursor=pointer]:
+                        - /url: javascript:;
+                    - cell [ref=f8e405]:
+                      - link "More" [ref=f8e406] [cursor=pointer]:
+                        - /url: "#"
+            - generic [ref=f8e407]:
+              - table [ref=f8e408]:
+                - rowgroup [ref=f8e409]:
+                  - row [ref=f8e410]:
+                    - cell "Top Organizations" [ref=f8e411]
+                    - cell [ref=f8e412]
+                    - cell [ref=f8e415]:
+                      - img "Edit" [ref=f8e417] [cursor=pointer]
+                      - img "Refresh" [ref=f8e419] [cursor=pointer]
+                      - img "Hide" [ref=f8e421] [cursor=pointer]
+                      - img "Close" [ref=f8e422]
+              - table:
+                - rowgroup:
+                  - row:
+                    - cell
+              - table [ref=f8e423]:
+                - rowgroup [ref=f8e424]:
+                  - row [ref=f8e425]:
+                    - cell [ref=f8e426]:
+                      - link "Scroll" [ref=f8e427] [cursor=pointer]:
+                        - /url: javascript:;
+                    - cell [ref=f8e428]:
+                      - link "More" [ref=f8e429] [cursor=pointer]:
+                        - /url: "#"
+  - table [ref=f8e430]:
+    - rowgroup [ref=f8e431]:
+      - row [ref=f8e432]:
+        - cell "Powered by vtiger CRM 5.4.0" [ref=f8e433]
+        - cell [ref=f8e435]:
+          - generic [ref=f8e436]:
+            - text: © 2004-2026
+            - link "vtiger.com" [ref=f8e437] [cursor=pointer]:
+              - /url: http://www.vtiger.com
+            - text: "|"
+            - link "Read License" [ref=f8e438] [cursor=pointer]:
+              - /url: javascript:mypopup()
+            - text: "|"
+            - link "Privacy Policy" [ref=f8e439] [cursor=pointer]:
+              - /url: http://www.vtiger.com/products/crm/privacy_policy.html
